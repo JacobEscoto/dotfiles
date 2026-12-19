@@ -12,7 +12,7 @@ return {
       lua = { "luacheck" },
       sh = { "shellcheck" },
       bash = { "shellcheck" },
-      go = { "golangci-lint" },
+      go = { "golangcilint" },
       python = { "ruff" },
     }
 
