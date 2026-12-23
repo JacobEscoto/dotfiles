@@ -219,6 +219,13 @@ vim.lsp.config("jdtls", {
   },
 })
 
+-- LSP for QML/Qt
+vim.lsp.config("qmlls", {
+  cmd = { "/usr/lib/qt6/bin/qmlls" },
+  filetypes = { "qml", "qmljs" },
+  root_markers = { ".qmlls.ini", ".git", "theme.conf" },
+})
+
 vim.lsp.enable({
   "gopls",
   "lua-language-server",
@@ -234,6 +241,7 @@ vim.lsp.enable({
   "tailwindcss",
   "pyright",
   "jdtls",
+  "qmlls",
 })
 
 vim.diagnostic.config({

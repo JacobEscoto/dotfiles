@@ -27,6 +27,7 @@ return {
         "tailwindcss-language-server",
         "pyright",
         "jdtls",
+        "qmlls",
 
         -- Formatters
         "stylua",
