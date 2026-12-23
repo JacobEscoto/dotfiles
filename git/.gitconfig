@@ -1,6 +1,7 @@
 [user]
   name  = JacobEscoto
   email = djacobescotoz@gmail.com
+	signingkey = /home/djacoz/.ssh/id_ed25519.pub
 
 [init]
   defaultBranch = main
@@ -19,3 +20,12 @@
 [credential "https://gist.github.com"]
   helper =
   helper = !gh auth git-credential
+
+[gpg]
+	format = ssh
+
+[commit]
+	gpgsign = true
+
+[gpg "ssh"]
+	allowedSignersFile = /home/djacoz/.ssh/allowed_signers
