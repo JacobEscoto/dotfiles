@@ -2,11 +2,10 @@ package installer
 
 import (
 	"bytes"
+	"dotfiles-installer/internal/config"
 	"fmt"
 	"os/exec"
 	"strings"
-
-	"dotfiles-installer/internal/config"
 )
 
 type PackageSummary struct {

@@ -1,12 +1,11 @@
 package installer
 
 import (
+	"dotfiles-installer/internal/config"
 	"fmt"
 	"os"
 	"path/filepath"
 	"time"
-
-	"dotfiles-installer/internal/config"
 )
 
 type SymlinkOptions struct {

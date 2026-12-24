@@ -30,6 +30,7 @@ func GetDefaultSymlinks() []SymlinkItem {
 		{Name: "starship", SourceRel: "starship/starship.toml", TargetRel: ".config/starship.toml"},
 		{Name: "fish", SourceRel: "fish", TargetRel: ".config/fish"},
 		{Name: "git", SourceRel: "git/.gitconfig", TargetRel: ".gitconfig"},
+		{Name: "tmux", SourceRel: "tmux", TargetRel: ".config/tmux"},
 	}
 }
 
@@ -65,5 +66,6 @@ func GetBrewPackages() []PackageItem {
 		{Name: "ripgrep", Binary: "rg", BrewFormula: "ripgrep"},
 		{Name: "fd", Binary: "fd", BrewFormula: "fd"},
 		{Name: "lazygit", Binary: "lazygit", BrewFormula: "lazygit"},
+		{Name: "tmux", Binary: "tmux", BrewFormula: "tmux"},
 	}
 }
