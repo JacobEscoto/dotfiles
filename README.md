@@ -20,6 +20,7 @@ My personal workflow configuration and customization for **Debian GNU/Linux**. T
 ### Terminal and shell environment
 
 - Kitty configuration
+- Tmux configuration (multiplexer)
 - Fish configuration
 - Starship prompt configuration
 
