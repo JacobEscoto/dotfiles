@@ -11,11 +11,9 @@ fish/functions
 micro/buffers/
 micro/backups/
 
-
-# Vim
-# nvim/lazy-lock.json is tracked on purpose: it pins plugin versions.
-
 # Installer binary
 installer/installer
 installer/installer-linux-amd64
 
+# tmux plugins
+tmux/plugins/
