@@ -7,10 +7,10 @@ set $file_manager dolphin
 set $browser firefox
 
 # Font for window titles
-font pango:monospace 8
+font pango:Rubik 7
 
-default_border none
-default_floating_border none
+default_border pixel 2
+default_floating_border pixel 2
 hide_edge_borders both
 
 workspace_layout default
@@ -23,7 +23,7 @@ default_orientation horizontal
 
 # Gaps
 gaps inner 0
-gaps outer 4
+gaps outer 2
 gaps top 30
 smart_gaps off
 
@@ -37,9 +37,9 @@ exec --no-startup-id ~/.config/i3/scripts/touchpad-setup.sh
 exec --no-startup-id dbus-update-activation-environment --systemd DISPLAY XDG_CURRENT_DESKTOP
 
 # Run commands for desktop personalization (Workspaces, polybar, wallpaper and picom).
-exec_always --no-startup-id ~/.config/polybar/launch.sh
 exec_always --no-startup-id ~/.config/i3/scripts/set-wallpaper.sh
-exec_always --no-startup-id bash -c "pkill -x picom; picom -b"
+exec --no-startup-id picom -b
+exec_always --no-startup-id ~/.config/polybar/launch.sh
 exec_always --no-startup-id bash -c "pkill -x dunst; dunst"
 
 # Start flameshot in the background
@@ -168,8 +168,6 @@ bindsym $mod+Shift+9 move container to workspace number $ws9; workspace number $
 bindsym $mod+Tab workspace next
 bindsym $mod+Shift+Tab workspace prev
 
-# Resize mode
-bindsym $mod+r mode "resize"
 
 mode "resize" {
   # Vim-style navigation
@@ -181,10 +179,21 @@ mode "resize" {
   # Exit resize mode
   bindsym Return mode "default"
   bindsym Escape mode "default"
+  bindsym $mod+r mode "default"
 }
+
+# Resize mode
+bindsym $mod+r mode "resize"
 
 # ========================================================
 #  Floating mode
 # ========================================================
 for_window [class="dolphin"] floating enable, border none
-for_window [class="Polybar"] floating enable, border none
+
+# ========================================================
+#  Client Colors
+# ========================================================
+client.focused          #89DCEB #181825 #CDD6F4 #89DCEB #89DCEB
+client.unfocused        #313244 #11111B #A6ADC8 #313244 #313244
+client.focused_inactive #313244 #11111B #A6ADC8 #313244 #313244
+client.urgent           #E78284 #E78284 #11111B #E78284 #E78284
