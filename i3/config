@@ -7,7 +7,7 @@ set $file_manager dolphin
 set $browser firefox
 
 # Font for window titles
-font pango:Rubik 8
+font pango:monospace 8
 
 default_border none
 default_floating_border none
@@ -22,7 +22,7 @@ popup_during_fullscreen smart
 default_orientation horizontal
 
 # Gaps
-gaps inner 6
+gaps inner 0
 gaps outer 4
 gaps top 30
 smart_gaps off
@@ -84,7 +84,6 @@ bindsym $mod+period exec rofi -show emoji -modi emoji -theme ~/.config/rofi/emoj
 bindsym Control+Shift+Escape exec --no-startup-id kitty -- btop
 
 # Kill window
-bindsym $mod+w kill
 bindsym $mod+Shift+q kill
 
 # Floating modifier
@@ -94,7 +93,7 @@ floating_modifier $mod
 bindsym $mod+Shift+space floating toggle
 
 # Layouts
-bindsym $mod+t layout tabbed
+bindsym $mod+w layout tabbed
 bindsym $mod+s layout stacking
 bindsym $mod+u layout toggle split
 
